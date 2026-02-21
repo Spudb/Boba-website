@@ -1,0 +1,10 @@
+img {
+    width: 700px;
+}
+
+body {
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    background: rgb(225, 214, 253);
+    color: rgb(214, 73, 120);
+}
